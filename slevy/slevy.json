@@ -1,5 +1,719 @@
 [
   {
+    "id": "p448a8c",
+    "name": "Pivo Zlatý Bažant plech",
+    "desc": "0.5 l",
+    "store": "penny",
+    "storeName": "Penny",
+    "category": "PIVO",
+    "emoji": "🍺",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/32972516-a6f1-4f49-9e95-d4bdd5b0d77d/88-101549-229001706-tQ8v20q3.jpg",
+    "priceNew": 12.9,
+    "priceOld": 17.42,
+    "validUntil": "2026-12-20",
+    "url": "https://www.penny.cz/products/pivo-zlaty-bazant-plech-88101549"
+  },
+  {
+    "id": "p3a3714",
+    "name": "Salko karamel 8% Tatra",
+    "desc": "397 kg",
+    "store": "penny",
+    "storeName": "Penny",
+    "category": "TRVANLIVÉ A STERILOVANÉ PRODUKTY",
+    "emoji": "🛒",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/32972516-a6f1-4f49-9e95-d4bdd5b0d77d/88-102324-133860788-YNeBfgLP.jpg",
+    "priceNew": 34.9,
+    "priceOld": 47.12,
+    "validUntil": "2026-12-20",
+    "url": "https://www.penny.cz/products/salko-karamel-8-tatra-88102324"
+  },
+  {
+    "id": "p8971ee",
+    "name": "Pomeranče",
+    "desc": "2 kg",
+    "store": "penny",
+    "storeName": "Penny",
+    "category": "OVOCE",
+    "emoji": "🍎",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/32972516-a6f1-4f49-9e95-d4bdd5b0d77d/88-161105-0200170382-yc33wBbU.jpg",
+    "priceNew": 44.9,
+    "priceOld": 60.62,
+    "validUntil": "2026-12-20",
+    "url": "https://www.penny.cz/products/pomerance-88161105"
+  },
+  {
+    "id": "p31d492",
+    "name": "Hrozno bílé bezsemenné",
+    "desc": "500 kg",
+    "store": "penny",
+    "storeName": "Penny",
+    "category": "OVOCE",
+    "emoji": "🍎",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/32972516-a6f1-4f49-9e95-d4bdd5b0d77d/88-165107-039547476-tFTo5ucN.jpg",
+    "priceNew": 44.9,
+    "priceOld": 60.62,
+    "validUntil": "2026-12-20",
+    "url": "https://www.penny.cz/products/hrozno-bile-bezsemenne-88165107"
+  },
+  {
+    "id": "pd13dcb",
+    "name": "Punč z červeného vína",
+    "desc": "1 l",
+    "store": "penny",
+    "storeName": "Penny",
+    "category": "VÍNO A SEKT",
+    "emoji": "🍷",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/32972516-a6f1-4f49-9e95-d4bdd5b0d77d/88-200070-0133424323-Q2BAv0-8.jpg",
+    "priceNew": 44.9,
+    "priceOld": 60.62,
+    "validUntil": "2026-12-20",
+    "url": "https://www.penny.cz/products/punc-z-cerveneho-vina-88200070"
+  },
+  {
+    "id": "p361de0",
+    "name": "Máslo jihočeské",
+    "desc": "250 g",
+    "store": "penny",
+    "storeName": "Penny",
+    "category": "MLÉČNÉ VÝROBKY",
+    "emoji": "🧀",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/32972516-a6f1-4f49-9e95-d4bdd5b0d77d/88-201105-0117804779-suTnil4a.jpg",
+    "priceNew": 34.9,
+    "priceOld": 47.12,
+    "validUntil": "2026-12-20",
+    "url": "https://www.penny.cz/products/maslo-jihoceske-88201105"
+  },
+  {
+    "id": "p44ce88",
+    "name": "Kofola Vanilka",
+    "desc": "2 l",
+    "store": "penny",
+    "storeName": "Penny",
+    "category": "NEALKOHOLICKÉ NÁPOJE",
+    "emoji": "🥤",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/32972516-a6f1-4f49-9e95-d4bdd5b0d77d/88-210729-1754342389-2m4uJbdN.jpg",
+    "priceNew": 19.9,
+    "priceOld": 26.86,
+    "validUntil": "2026-12-20",
+    "url": "https://www.penny.cz/products/kofola-vanilka-88210729"
+  },
+  {
+    "id": "p1b3950",
+    "name": "Vánočanda",
+    "desc": "200 kg",
+    "store": "penny",
+    "storeName": "Penny",
+    "category": "ST WEB",
+    "emoji": "🛒",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/32972516-a6f1-4f49-9e95-d4bdd5b0d77d/88-210764-733717761-pnmgSiiA.jpg",
+    "priceNew": 9.9,
+    "priceOld": 13.37,
+    "validUntil": "2026-12-20",
+    "url": "https://www.penny.cz/products/vanocanda-88210764"
+  },
+  {
+    "id": "pb534ff",
+    "name": "Mléko kondenzované Salko 8% Tatra",
+    "desc": "397 kg",
+    "store": "penny",
+    "storeName": "Penny",
+    "category": "TRVANLIVÉ A STERILOVANÉ PRODUKTY",
+    "emoji": "🥛",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/32972516-a6f1-4f49-9e95-d4bdd5b0d77d/88-215112-0120178301-uJCxhUuN.jpg",
+    "priceNew": 29.9,
+    "priceOld": 40.37,
+    "validUntil": "2026-12-20",
+    "url": "https://www.penny.cz/products/mleko-kondenzovane-salko-8-tatra-88215112"
+  },
+  {
+    "id": "p5ce656",
+    "name": "Šunka nejvyšší jakosti Řezníkův talíř",
+    "desc": "100 g",
+    "store": "penny",
+    "storeName": "Penny",
+    "category": "UZENINY",
+    "emoji": "🌭",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/32972516-a6f1-4f49-9e95-d4bdd5b0d77d/88-300003-0302803376-mwoNrZEi.jpg",
+    "priceNew": 18.9,
+    "priceOld": 25.52,
+    "validUntil": "2026-12-20",
+    "url": "https://www.penny.cz/products/sunka-nejvyssi-jakosti-reznikuv-talir-88300003"
+  },
+  {
+    "id": "p1a9550",
+    "name": "Salám drůbeží Junior Řezníkův Talíř",
+    "desc": "400 g",
+    "store": "penny",
+    "storeName": "Penny",
+    "category": "UZENINY",
+    "emoji": "🌭",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/32972516-a6f1-4f49-9e95-d4bdd5b0d77d/88-300028-1494406761-2ovzVVVE.jpg",
+    "priceNew": 19.9,
+    "priceOld": 26.86,
+    "validUntil": "2026-12-20",
+    "url": "https://www.penny.cz/products/salam-drubezi-junior-reznikuv-talir-88300028"
+  },
+  {
+    "id": "pce8f1a",
+    "name": "Vejce čerstvá M z podestýlky Karlova Koruna",
+    "desc": "10 ks",
+    "store": "penny",
+    "storeName": "Penny",
+    "category": "VEJCE",
+    "emoji": "🥚",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/32972516-a6f1-4f49-9e95-d4bdd5b0d77d/88-300602-227314062-3WBs5BQf.jpg",
+    "priceNew": 24.9,
+    "priceOld": 33.62,
+    "validUntil": "2026-12-20",
+    "url": "https://www.penny.cz/products/vejce-cerstva-m-z-podestylky-karlova-koruna-88300602"
+  },
+  {
+    "id": "p548a6a",
+    "name": "Relax džus 100% PET",
+    "desc": "1 l",
+    "store": "penny",
+    "storeName": "Penny",
+    "category": "NEALKOHOLICKÉ NÁPOJE",
+    "emoji": "🥤",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/32972516-a6f1-4f49-9e95-d4bdd5b0d77d/88-300808-1483028789-v15pp3p6.jpg",
+    "priceNew": 29.9,
+    "priceOld": 40.37,
+    "validUntil": "2026-12-20",
+    "url": "https://www.penny.cz/products/relax-dzus-100-pet-88300808"
+  },
+  {
+    "id": "pb88cd1",
+    "name": "Treska aljašská Mylord",
+    "desc": "400 kg",
+    "store": "penny",
+    "storeName": "Penny",
+    "category": "MRAŽENÁ RYBA / MOŘSKÉ PLODY",
+    "emoji": "🐟",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/32972516-a6f1-4f49-9e95-d4bdd5b0d77d/88-301228-1851224716-cxRiMQxC.jpg",
+    "priceNew": 59.9,
+    "priceOld": 80.87,
+    "validUntil": "2026-12-20",
+    "url": "https://www.penny.cz/products/treska-aljasska-mylord-88301228"
+  },
+  {
+    "id": "p5802d4",
+    "name": "Svařené víno",
+    "desc": "1 l",
+    "store": "penny",
+    "storeName": "Penny",
+    "category": "VÍNO A SEKT",
+    "emoji": "🍷",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/32972516-a6f1-4f49-9e95-d4bdd5b0d77d/88-424777-1281251303-D75QaLFo.jpg",
+    "priceNew": 29.9,
+    "priceOld": 40.37,
+    "validUntil": "2026-12-20",
+    "url": "https://www.penny.cz/products/svarene-vino-88424777"
+  },
+  {
+    "id": "pc9c905",
+    "name": "Sekt Bohemia Demi Sec",
+    "desc": "0.75 l",
+    "store": "penny",
+    "storeName": "Penny",
+    "category": "VÍNO A SEKT",
+    "emoji": "🍷",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/32972516-a6f1-4f49-9e95-d4bdd5b0d77d/88-431201-1878029602-JqifzyBm.jpg",
+    "priceNew": 89.9,
+    "priceOld": 121.37,
+    "validUntil": "2026-12-20",
+    "url": "https://www.penny.cz/products/sekt-bohemia-demi-sec-88431201"
+  },
+  {
+    "id": "pee2974",
+    "name": "Sekt Bohemia brut",
+    "desc": "0.75 l",
+    "store": "penny",
+    "storeName": "Penny",
+    "category": "VÍNO A SEKT",
+    "emoji": "🍷",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/32972516-a6f1-4f49-9e95-d4bdd5b0d77d/88-431221-1060710027-Nww8jn_W.jpg",
+    "priceNew": 89.9,
+    "priceOld": 121.37,
+    "validUntil": "2026-12-20",
+    "url": "https://www.penny.cz/products/sekt-bohemia-brut-88431221"
+  },
+  {
+    "id": "p65fc1b",
+    "name": "Kofola Original",
+    "desc": "2 l",
+    "store": "penny",
+    "storeName": "Penny",
+    "category": "NEALKOHOLICKÉ NÁPOJE",
+    "emoji": "🥤",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/32972516-a6f1-4f49-9e95-d4bdd5b0d77d/88-464210-1478978665-S6NFjszm.jpg",
+    "priceNew": 19.9,
+    "priceOld": 26.86,
+    "validUntil": "2026-12-20",
+    "url": "https://www.penny.cz/products/kofola-original-88464210"
+  },
+  {
+    "id": "pa76956",
+    "name": "Relax džus 100%",
+    "desc": "1 l",
+    "store": "penny",
+    "storeName": "Penny",
+    "category": "NEALKOHOLICKÉ NÁPOJE",
+    "emoji": "🥤",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/32972516-a6f1-4f49-9e95-d4bdd5b0d77d/88-471325-0428824633-1FlXeOe1.jpg",
+    "priceNew": 29.9,
+    "priceOld": 40.37,
+    "validUntil": "2026-12-20",
+    "url": "https://www.penny.cz/products/relax-dzus-100-88471325"
+  },
+  {
+    "id": "pce406f",
+    "name": "Káva mletá Marila Standard",
+    "desc": "1 g",
+    "store": "penny",
+    "storeName": "Penny",
+    "category": "KÁVA",
+    "emoji": "☕",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/32972516-a6f1-4f49-9e95-d4bdd5b0d77d/88-502121-206031598-Dkbj5F9k.jpg",
+    "priceNew": 179.9,
+    "priceOld": 242.87,
+    "validUntil": "2026-12-20",
+    "url": "https://www.penny.cz/products/kava-mleta-marila-standard-88502121"
+  },
+  {
+    "id": "b4599d7",
+    "name": "Vitana Houskové knedlíky 450g",
+    "desc": "450 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Přílohy",
+    "emoji": "🛒",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-176370-0266752698-l7-TcC-z.jpg",
+    "priceNew": 39.9,
+    "priceOld": 53.87,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/vitana-houskove-knedliky-450g-82176370"
+  },
+  {
+    "id": "b2c7e59",
+    "name": "Vitana Knedlíky s burizony 400g",
+    "desc": "400 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Přílohy",
+    "emoji": "🛒",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-177006-0699614466-cDcfqe4D.jpg",
+    "priceNew": 29.9,
+    "priceOld": 46.9,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/vitana-knedliky-s-burizony-400g-82177006"
+  },
+  {
+    "id": "b5c227e",
+    "name": "Vitana Rajská omáčka 65g",
+    "desc": "65 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Hlavní jídla",
+    "emoji": "🛒",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-210861-1766274929-2WU_o37i.jpg",
+    "priceNew": 29.9,
+    "priceOld": 40.37,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/vitana-rajska-omacka-65g-82210861"
+  },
+  {
+    "id": "baccd06",
+    "name": "Vitana Bistro Nudle polévka s hovězí příchutí 66g",
+    "desc": "60 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Polévky",
+    "emoji": "🥩",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-222569-601282393-A0hgm5g7.jpg",
+    "priceNew": 19.9,
+    "priceOld": 26.86,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/vitana-bistro-nudle-polevka-s-hovezi-prichuti-66g-82222569"
+  },
+  {
+    "id": "b02e66e",
+    "name": "Vitana Bistro Nudle polévka s kuřecí příchutí 66g",
+    "desc": "60 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Polévky",
+    "emoji": "🍗",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-222570-1643677788--vbpSAHj.jpg",
+    "priceNew": 19.9,
+    "priceOld": 26.86,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/vitana-bistro-nudle-polevka-s-kureci-prichuti-66g-82222570"
+  },
+  {
+    "id": "bb522c3",
+    "name": "Bask Bramborové těsto 400g",
+    "desc": "400 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Přílohy",
+    "emoji": "🥔",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-235118-296929630-2IQG5k0_.jpg",
+    "priceNew": 36.9,
+    "priceOld": 49.82,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/bask-bramborove-testo-400g-82235118"
+  },
+  {
+    "id": "b6da5d6",
+    "name": "Vitana Bistro Kuře na paprice 72g",
+    "desc": "72 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Hlavní jídla",
+    "emoji": "🍗",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-239250-1580192413-NsP-nq90.jpg",
+    "priceNew": 29.9,
+    "priceOld": 40.37,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/vitana-bistro-kure-na-paprice-72g-82239250"
+  },
+  {
+    "id": "bac6c1d",
+    "name": "Knorr Písmenková polévka 82g",
+    "desc": "82 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Polévky",
+    "emoji": "🍲",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-248800-0128413064-tHEc2E5i.jpg",
+    "priceNew": 24.9,
+    "priceOld": 33.62,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/knorr-pismenkova-polevka-82g-82248800"
+  },
+  {
+    "id": "bbe1f4a",
+    "name": "MAGGI NÁPADY Zapečené kuře se žampiony a smetanou 30g",
+    "desc": "30 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Hlavní jídla",
+    "emoji": "🥛",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-251167-0111622897-knafY_AE.jpg",
+    "priceNew": 35.9,
+    "priceOld": 48.47,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/maggi-napady-zapecene-kure-se-zampiony-a-smetanou-30g-82251167"
+  },
+  {
+    "id": "bad37ee",
+    "name": "Vitana Rychlá večeře Sýrová omáčka s těstovinami 160g",
+    "desc": "160 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Hlavní jídla",
+    "emoji": "🧀",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-254038-0210335437-9HxumUu3.jpg",
+    "priceNew": 39.9,
+    "priceOld": 53.87,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/vitana-rychla-vecere-syrova-omacka-s-testovinami-160g-82254038"
+  },
+  {
+    "id": "b6c4a4f",
+    "name": "Vitana Rychlá večeře Houbová omáčka s těstovinami 154g",
+    "desc": "154 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Hlavní jídla",
+    "emoji": "🍝",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-259768-2013173297-O2luCHaM.jpg",
+    "priceNew": 39.9,
+    "priceOld": 53.87,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/vitana-rychla-vecere-houbova-omacka-s-testovinami-154g-82259768"
+  },
+  {
+    "id": "b213194",
+    "name": "MAGGI NÁPADY Zapečené kuře se sýrovou omáčkou 32g",
+    "desc": "32 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Hlavní jídla",
+    "emoji": "🧀",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-264179-2041660324-Z9jKezxo.jpg",
+    "priceNew": 35.9,
+    "priceOld": 48.47,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/maggi-napady-zapecene-kure-se-syrovou-omackou-32g-82264179"
+  },
+  {
+    "id": "b62d6b8",
+    "name": "Knorr Krémová polévka s liškami 56g",
+    "desc": "56 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Polévky",
+    "emoji": "🍲",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-265686-1697779294-yrNDH_79.jpg",
+    "priceNew": 24.9,
+    "priceOld": 33.62,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/knorr-kremova-polevka-s-liskami-56g-82265686"
+  },
+  {
+    "id": "b3de403",
+    "name": "MAGGI Polévka s játrovými knedlíčky a nudlemi 50g",
+    "desc": "50 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Polévky",
+    "emoji": "🍲",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-274910-0165535682--r7CffMe.jpg",
+    "priceNew": 24.9,
+    "priceOld": 39.9,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/maggi-polevka-s-jatrovymi-knedlicky-a-nudlemi-50g-82274910"
+  },
+  {
+    "id": "b00a874",
+    "name": "Vitana Omáčka 4 druhy sýra 46g",
+    "desc": "46 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Hlavní jídla",
+    "emoji": "🧀",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-275030-287727799-w8TfZY5K.jpg",
+    "priceNew": 29.9,
+    "priceOld": 40.37,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/vitana-omacka-4-druhy-syra-46g-82275030"
+  },
+  {
+    "id": "b3b5e8b",
+    "name": "Vitana Bistro Těstoviny sýrová omáčka 72g",
+    "desc": "72 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Hlavní jídla",
+    "emoji": "🧀",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-275045-0732803043-vTJhc1it.jpg",
+    "priceNew": 29.9,
+    "priceOld": 40.37,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/vitana-bistro-testoviny-syrova-omacka-72g-82275045"
+  },
+  {
+    "id": "b8cd53f",
+    "name": "Vitana Bramborová kaše bez mléka 100g",
+    "desc": "100 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Přílohy",
+    "emoji": "🥔",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-281187-207348968-rUsbp3U4.jpg",
+    "priceNew": 27.9,
+    "priceOld": 37.66,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/vitana-bramborova-kase-bez-mleka-100g-82281187"
+  },
+  {
+    "id": "b179bf3",
+    "name": "Toffifee Celá jádra lískových ořechů v karamelu s lískoořechovým krémem a čokoládou 125g",
+    "desc": "125 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Bonboniéry",
+    "emoji": "🍫",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-287890-960609276-4Zuy3gjM.jpg",
+    "priceNew": 29.9,
+    "priceOld": 54.9,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/toffifee-cela-jadra-liskovych-orechu-v-karamelu-s-liskoorechovym-kremem-a-cokoladou-125g-82287890"
+  },
+  {
+    "id": "be1e838",
+    "name": "BILLA Premium Hořká čokoláda 100g",
+    "desc": "100 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Hořká",
+    "emoji": "🍫",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-329620-0120312301-a6KCVWiY.jpg",
+    "priceNew": 54.9,
+    "priceOld": 74.12,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/billa-premium-horka-cokolada-100g-82329620"
+  },
+  {
+    "id": "bf49edd",
+    "name": "ORION LENTILKY Adventní kalendář 193,9g",
+    "desc": "193.9 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Mléčné čokolády sezónní",
+    "emoji": "🧀",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-339202-666882483-y994eqrN.jpg",
+    "priceNew": 99.0,
+    "priceOld": 133.65,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/orion-lentilky-adventni-kalendar-1939g-82339202"
+  },
+  {
+    "id": "b7be391",
+    "name": "Milka Santa dutá figurka limitovaná edice, mléčná čokoláda 90g",
+    "desc": "90 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Mléčné čokolády sezónní",
+    "emoji": "🧀",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-343889-0839321417-sJS9VJDH.jpg",
+    "priceNew": 39.9,
+    "priceOld": 53.87,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/milka-santa-duta-figurka-limitovana-edice-mlecna-cokolada-90g-82343889"
+  },
+  {
+    "id": "ba1c9a0",
+    "name": "Milka Santa dutá figurka limitovaná edice, mléčná čokoláda 45g",
+    "desc": "45 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Mléčné čokolády sezónní",
+    "emoji": "🧀",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-351095-2078294812-zee9M8cT.jpg",
+    "priceNew": 19.9,
+    "priceOld": 26.86,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/milka-santa-duta-figurka-limitovana-edice-mlecna-cokolada-45g-82351095"
+  },
+  {
+    "id": "b97fdcf",
+    "name": "KitKat Mikuláš čokoládová figurka 45g",
+    "desc": "45 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Mléčné čokolády sezónní",
+    "emoji": "🧀",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-358579-240073554-cQUyyTpk.jpg",
+    "priceNew": 19.9,
+    "priceOld": 26.86,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/kitkat-mikulas-cokoladova-figurka-45g-82358579"
+  },
+  {
+    "id": "be1c8eb",
+    "name": "Pez Figurka + 2 Pez štangličky ovocné",
+    "desc": "17 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Komprimáty",
+    "emoji": "🛒",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-112680-0973525465-nUvrJ_-7.jpg",
+    "priceNew": 29.9,
+    "priceOld": 59.9,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/pez-figurka-2-pez-stanglicky-ovocne-82112680"
+  },
+  {
+    "id": "b01872f",
+    "name": "Opavia Bebe rodinné jemné sušenky obohacené železem, hořčíkem a vitaminy E a B1. balení 130 g",
+    "desc": "130 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Cereální",
+    "emoji": "🍪",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-123380-1305872912-vEzzbr0S.jpg",
+    "priceNew": 19.9,
+    "priceOld": 25.9,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/opavia-bebe-rodinne-jemne-susenky-obohacene-zelezem-horcikem-a-vitaminy-e-a-b1-baleni-130-g-82123380"
+  },
+  {
+    "id": "b2b0c56",
+    "name": "Opavia Bebe rodinné kakaové sušenky obohacené železem, hořčíkem a vitaminy E a B1. balení 130 g",
+    "desc": "130 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Cereální",
+    "emoji": "🍪",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-123406-930180236-xg76deoG.jpg",
+    "priceNew": 19.9,
+    "priceOld": 25.9,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/opavia-bebe-rodinne-kakaove-susenky-obohacene-zelezem-horcikem-a-vitaminy-e-a-b1-baleni-130-g-82123406"
+  },
+  {
+    "id": "ba90d90",
+    "name": "ORION Studentská pečeť Mléčná čokoláda s arašídy, rozinkami a želé 170g",
+    "desc": "170 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Mléčné čokolády ochucené",
+    "emoji": "🧀",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-149617-0211007233-jWpvV31Q.jpg",
+    "priceNew": 59.9,
+    "priceOld": 80.87,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/orion-studentska-pecet-mlecna-cokolada-s-arasidy-rozinkami-a-zele-170g-82149617"
+  },
+  {
+    "id": "b4d95be",
+    "name": "Opavia sušenky Polomáčené hořké, Pro mini-zvyky, Samostatné balení, 100 g",
+    "desc": "100 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Bez náplně",
+    "emoji": "🍪",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-175455-0153578308-D8nPRjPr.jpg",
+    "priceNew": 19.9,
+    "priceOld": 26.86,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/opavia-susenky-polomacene-horke-pro-minizvyky-samostatne-baleni-100-g-82175455"
+  },
+  {
+    "id": "bf07543",
+    "name": "Ferrero Rocher Oplatky s polevou z mléčné čokolády a drcenými lískovými oříšky 16 ks 200g",
+    "desc": "200 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Bonboniéry",
+    "emoji": "🧀",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-176172-0927442592-jg-et4gX.jpg",
+    "priceNew": 149.9,
+    "priceOld": 202.37,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/ferrero-rocher-oplatky-s-polevou-z-mlecne-cokolady-a-drcenymi-liskovymi-orisky-16-ks-200g-82176172"
+  },
+  {
+    "id": "b109378",
+    "name": "Ferrero Raffaello Oplatka s náplní a celou mandlí zdobená strouhaným kokosem 150g",
+    "desc": "150 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Bonboniéry",
+    "emoji": "🛒",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-176180-0108824885-uzW8qGsW.jpg",
+    "priceNew": 99.9,
+    "priceOld": 134.87,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/ferrero-raffaello-oplatka-s-naplni-a-celou-mandli-zdobena-strouhanym-kokosem-150g-82176180"
+  },
+  {
+    "id": "b1ad5cd",
+    "name": "Raffaello 40g",
+    "desc": "40 kg",
+    "store": "billa",
+    "storeName": "Billa",
+    "category": "Bonboniéry",
+    "emoji": "🛒",
+    "image": "https://images.cdn.europe-west1.gcp.commercetools.com/1df039f1-4705-4f79-aa90-cf907a6ec063/82-176198-500636656-ch1BlmV-.jpg",
+    "priceNew": 24.9,
+    "priceOld": 33.62,
+    "validUntil": "",
+    "url": "https://www.billa.cz/produkt/raffaello-40g-82176198"
+  },
+  {
     "id": "l228d99",
     "name": "Český čerstvý kapr půlky",
     "desc": "cena za 100 g",
@@ -28,6 +742,20 @@
     "url": "https://www.lidl.cz/p/segafredo-intermezzo/p11572053"
   },
   {
+    "id": "laa56b9",
+    "name": "Filet z lososa s kůží",
+    "desc": "cena za 100 g",
+    "store": "lidl",
+    "storeName": "Lidl",
+    "category": "Ryby a mořské plody",
+    "emoji": "🐟",
+    "image": "https://www.lidl.cz/assets/gcp0f1728ca4e1048e9af84bd910acfd94d.png",
+    "priceNew": 28.9,
+    "priceOld": 39.02,
+    "validUntil": "2026-12-24",
+    "url": "https://www.lidl.cz/p/filet-z-lososa-s-kuzi/p11006115"
+  },
+  {
     "id": "lb2dbe1",
     "name": "Podestýlková vejce „M”",
     "desc": "20 kus",
@@ -42,18 +770,32 @@
     "url": "https://www.lidl.cz/p/podestylkova-vejce-m/p11568804"
   },
   {
-    "id": "laa56b9",
-    "name": "Filet z lososa s kůží",
+    "id": "l326280",
+    "name": "Brambory salátové",
+    "desc": "5 kg - balení",
+    "store": "lidl",
+    "storeName": "Lidl",
+    "category": "Zelenina",
+    "emoji": "🥦",
+    "image": "https://www.lidl.cz/assets/gcp04665fdfcd244f8b876df455d2e2ba90.png",
+    "priceNew": 49.9,
+    "priceOld": 99.9,
+    "validUntil": "2026-12-24",
+    "url": "https://www.lidl.cz/p/brambory-salatove/p11214292"
+  },
+  {
+    "id": "lbac242",
+    "name": "Český čerstvý kapr filet",
     "desc": "cena za 100 g",
     "store": "lidl",
     "storeName": "Lidl",
     "category": "Ryby a mořské plody",
     "emoji": "🐟",
-    "image": "https://www.lidl.cz/assets/gcp0f1728ca4e1048e9af84bd910acfd94d.png",
-    "priceNew": 28.9,
-    "priceOld": 39.02,
+    "image": "https://www.lidl.cz/assets/gcpe45bec51fbf7456e952660ad30e9e77b.png",
+    "priceNew": 36.9,
+    "priceOld": 49.82,
     "validUntil": "2026-12-24",
-    "url": "https://www.lidl.cz/p/filet-z-lososa-s-kuzi/p11006115"
+    "url": "https://www.lidl.cz/p/cesky-cerstvy-kapr-filet/p11565735"
   },
   {
     "id": "lf25a6f",
@@ -70,18 +812,32 @@
     "url": "https://www.lidl.cz/p/kureci-prsni-rizky/p11572647"
   },
   {
-    "id": "l2e4dcb",
-    "name": "PROSPERPLAST Nádrž na dešťovou vodu »Aqua Tower«, 350 l",
-    "desc": "",
+    "id": "la4525f",
+    "name": "PILSNER URQUELL Retro edice",
+    "desc": "0,5 l",
     "store": "lidl",
     "storeName": "Lidl",
-    "category": "Zahradnické potřeby",
-    "emoji": "💧",
-    "image": "https://www.lidl.cz/assets/gcpd8c1f459e1974da59585eeccf7a474b6.jpg",
-    "priceNew": 5999,
-    "priceOld": 8098.65,
-    "validUntil": "",
-    "url": "https://www.lidl.cz/p/prosperplast-nadrz-na-destovou-vodu-aqua-tower-350-l/p100416680"
+    "category": "Pivo a cider",
+    "emoji": "🍺",
+    "image": "https://www.lidl.cz/assets/gcp1943b5bb21704905a2239fa5a4fedd85.png",
+    "priceNew": 25.9,
+    "priceOld": 34.97,
+    "validUntil": "2026-12-24",
+    "url": "https://www.lidl.cz/p/pilsner-urquell-retro-edice/p11566942"
+  },
+  {
+    "id": "lf87cb1",
+    "name": "ALLINI Prosecco Spumante DOC",
+    "desc": "0,75 l",
+    "store": "lidl",
+    "storeName": "Lidl",
+    "category": "Prosecco",
+    "emoji": "🛒",
+    "image": "https://www.lidl.cz/assets/gcp786fea7e814948e0b1c7d2adbffea6fb.png",
+    "priceNew": 99.9,
+    "priceOld": 179.9,
+    "validUntil": "2026-12-24",
+    "url": "https://www.lidl.cz/p/allini-prosecco-spumante-doc/p11151591"
   },
   {
     "id": "l7a0a5b",
@@ -98,60 +854,18 @@
     "url": "https://www.lidl.cz/p/mila-s-world-granule/p11684484"
   },
   {
-    "id": "l0d29b9",
-    "name": "KOFOLA",
-    "desc": "4 x 2,25 l",
+    "id": "l2e4dcb",
+    "name": "PROSPERPLAST Nádrž na dešťovou vodu »Aqua Tower«, 350 l",
+    "desc": "",
     "store": "lidl",
     "storeName": "Lidl",
-    "category": "Nealkoholické nápoje",
-    "emoji": "🥤",
-    "image": "https://www.lidl.cz/assets/gcpd3033f21130f4ac4bce55015436bb01c.png",
-    "priceNew": 89.9,
-    "priceOld": 121.37,
-    "validUntil": "2026-12-20",
-    "url": "https://www.lidl.cz/p/kofola/p11567793"
-  },
-  {
-    "id": "l5523f2",
-    "name": "VELVET Kuchyňské utěrky Turbo",
-    "desc": "340 útržků",
-    "store": "lidl",
-    "storeName": "Lidl",
-    "category": "Toaletní papír",
-    "emoji": "🛒",
-    "image": "https://www.lidl.cz/assets/gcp9f567054a5bf495ca9726cb0d3b1b484.png",
-    "priceNew": 69.9,
-    "priceOld": 94.37,
-    "validUntil": "2026-12-20",
-    "url": "https://www.lidl.cz/p/velvet-kuchynske-uterky-turbo/p11567539"
-  },
-  {
-    "id": "lf19f7a",
-    "name": "Mleté vepřové maso",
-    "desc": "1 kg",
-    "store": "lidl",
-    "storeName": "Lidl",
-    "category": "Vepřové maso",
-    "emoji": "🥩",
-    "image": "https://www.lidl.cz/assets/gcp3bdca789acde4648ab1835ae2865b954.png",
-    "priceNew": 89.9,
-    "priceOld": 121.37,
-    "validUntil": "2026-12-24",
-    "url": "https://www.lidl.cz/p/mlete-veprove-maso/p11309843"
-  },
-  {
-    "id": "lc92d50",
-    "name": "BOHEMIA SEKT Demi Sec",
-    "desc": "0,75 l",
-    "store": "lidl",
-    "storeName": "Lidl",
-    "category": "Šumivé víno",
-    "emoji": "🍷",
-    "image": "https://www.lidl.cz/assets/gcp6c70ff1c95e8437da771afff3eaea8aa.png",
-    "priceNew": 119.9,
-    "priceOld": 179.9,
-    "validUntil": "2026-12-20",
-    "url": "https://www.lidl.cz/p/bohemia-sekt-demi-sec/p11568174"
+    "category": "Zahradnické potřeby",
+    "emoji": "💧",
+    "image": "https://www.lidl.cz/assets/gcpd8c1f459e1974da59585eeccf7a474b6.jpg",
+    "priceNew": 5999,
+    "priceOld": 8098.65,
+    "validUntil": "",
+    "url": "https://www.lidl.cz/p/prosperplast-nadrz-na-destovou-vodu-aqua-tower-350-l/p100416680"
   },
   {
     "id": "laec9bc",
@@ -1344,6 +2058,20 @@
     "url": "https://www.kupi.cz/sleva/bonboniera-toffifee-storck"
   },
   {
+    "id": "a42ec38",
+    "name": "Bonboniéry Orion",
+    "desc": "144 g",
+    "store": "albert",
+    "storeName": "Albert",
+    "category": "Bonboniéry",
+    "emoji": "🛒",
+    "image": "https://img.kupi.cz/kupi/thumbs/bonboniery-orion_170_340.png",
+    "priceNew": 59.9,
+    "priceOld": 83.86,
+    "validUntil": "2027-01-03",
+    "url": "https://www.kupi.cz/sleva/bonboniery-orion"
+  },
+  {
     "id": "ac62554",
     "name": "Božkov Tradiční",
     "desc": "0.5 l",
@@ -1440,20 +2168,6 @@
     "priceOld": 41.86,
     "validUntil": "2026-12-20",
     "url": "https://www.kupi.cz/sleva/chipsy-lays"
-  },
-  {
-    "id": "ac75e2f",
-    "name": "Chipsy Pringles - tubus",
-    "desc": "125 g",
-    "store": "albert",
-    "storeName": "Albert",
-    "category": "Chipsy, křupky, tyčinky",
-    "emoji": "🛒",
-    "image": "https://img.kupi.cz/kupi/thumbs/chipsy-pringles-tubus-1_170_340.jpg",
-    "priceNew": 49.9,
-    "priceOld": 69.86,
-    "validUntil": "2026-12-20",
-    "url": "https://www.kupi.cz/sleva/chipsy-pringles-tubus"
   },
   {
     "id": "a261f0e",
@@ -1736,20 +2450,6 @@
     "url": "https://www.kupi.cz/sleva/kartacek-na-zuby-curaprox"
   },
   {
-    "id": "aa8c26c",
-    "name": "Kečup Gurmán Otma",
-    "desc": "520 g",
-    "store": "albert",
-    "storeName": "Albert",
-    "category": "Kečupy a protlaky",
-    "emoji": "🛒",
-    "image": "https://img.kupi.cz/kupi/thumbs/kecup-gurman-otma_170_340.png",
-    "priceNew": 49.9,
-    "priceOld": 69.86,
-    "validUntil": "2026-12-20",
-    "url": "https://www.kupi.cz/sleva/kecup-gurman-otma"
-  },
-  {
     "id": "af2d19a",
     "name": "Kiwi",
     "desc": "1 ks",
@@ -1862,20 +2562,6 @@
     "url": "https://www.kupi.cz/sleva/kureci-stehna-albert"
   },
   {
-    "id": "a3e150b",
-    "name": "Ledový čaj Aquila",
-    "desc": "0.5 l",
-    "store": "albert",
-    "storeName": "Albert",
-    "category": "Ledové čaje",
-    "emoji": "🍵",
-    "image": "https://img.kupi.cz/kupi/thumbs/ledovy-caj-aquila-1_170_340.jpg",
-    "priceNew": 23.9,
-    "priceOld": 33.46,
-    "validUntil": "2027-01-03",
-    "url": "https://www.kupi.cz/sleva/ledovy-caj-aquila"
-  },
-  {
     "id": "a701b93",
     "name": "Likér na pečení Božkov",
     "desc": "0.5 l",
@@ -1888,20 +2574,6 @@
     "priceOld": 125.86,
     "validUntil": "2026-12-20",
     "url": "https://www.kupi.cz/sleva/liker-na-peceni-bozkov"
-  },
-  {
-    "id": "acbbaa3",
-    "name": "Likéry Vaječný sen Palírna U Zeleného Stromu",
-    "desc": "0.5 l",
-    "store": "albert",
-    "storeName": "Albert",
-    "category": "Likéry, aperitivy a míchané nápoje",
-    "emoji": "🥤",
-    "image": "https://img.kupi.cz/kupi/thumbs/likery-vajecny-sen-palirna-u-zeleneho-stromu_170_340.jpg",
-    "priceNew": 109.9,
-    "priceOld": 153.86,
-    "validUntil": "2027-01-03",
-    "url": "https://www.kupi.cz/sleva/likery-vajecny-sen-palirna-u-zeleneho-stromu"
   },
   {
     "id": "aa99a5a",
@@ -2408,20 +3080,6 @@
     "url": "https://www.kupi.cz/sleva/pivo-svetly-lezak-12-ryze-horka-radegast"
   },
   {
-    "id": "a397737",
-    "name": "Pivo světlý ležák 12° Staropramen",
-    "desc": "0.5 l",
-    "store": "albert",
-    "storeName": "Albert",
-    "category": "Pivo",
-    "emoji": "🍺",
-    "image": "https://img.kupi.cz/kupi/thumbs/pivo-svetly-lezak-12-staropramen-1_170_340.jpg",
-    "priceNew": 12.9,
-    "priceOld": 18.06,
-    "validUntil": "2026-12-20",
-    "url": "https://www.kupi.cz/sleva/pivo-svetly-lezak-12-staropramen"
-  },
-  {
     "id": "a054f13",
     "name": "Pivo světlý ležák 12° Zlatý Bažant",
     "desc": "0.5 l",
@@ -2646,6 +3304,20 @@
     "url": "https://www.kupi.cz/sleva/salat-ledovy-albert"
   },
   {
+    "id": "a835d15",
+    "name": "Sekt nealkoholický dětský Robby Bubble",
+    "desc": "0.75 l",
+    "store": "albert",
+    "storeName": "Albert",
+    "category": "Sekt",
+    "emoji": "🥃",
+    "image": "https://img.kupi.cz/kupi/thumbs/sekt-nealkoholicky-detsky-robby-bubble-1_170_340.jpg",
+    "priceNew": 49.9,
+    "priceOld": 69.86,
+    "validUntil": "2026-12-20",
+    "url": "https://www.kupi.cz/sleva/sekt-nealkoholicky-detsky-robby-bubble"
+  },
+  {
     "id": "aa7155f",
     "name": "Sirup YO",
     "desc": "0.7 l",
@@ -2746,7 +3418,7 @@
   {
     "id": "ae4d60c",
     "name": "Sýr Hermelín Sedlčanský",
-    "desc": "100 g",
+    "desc": "80 g",
     "store": "albert",
     "storeName": "Albert",
     "category": "Sýry",
@@ -2896,6 +3568,48 @@
     "priceOld": 69.86,
     "validUntil": "2026-12-20",
     "url": "https://www.kupi.cz/sleva/veprova-kyta-bez-kosti"
+  },
+  {
+    "id": "a53fa73",
+    "name": "Vína Paul Mas",
+    "desc": "0.75 l",
+    "store": "albert",
+    "storeName": "Albert",
+    "category": "Víno ostatní",
+    "emoji": "🍷",
+    "image": "https://img.kupi.cz/kupi/thumbs/vino-paul-mas_170_340.jpg",
+    "priceNew": 109.9,
+    "priceOld": 153.86,
+    "validUntil": "2026-12-20",
+    "url": "https://www.kupi.cz/sleva/vina-paul-mas"
+  },
+  {
+    "id": "a67a910",
+    "name": "Vína Sommelier Club Víno Mikulov - přívlastková",
+    "desc": "0.75 l",
+    "store": "albert",
+    "storeName": "Albert",
+    "category": "Víno ostatní",
+    "emoji": "🍷",
+    "image": "https://img.kupi.cz/kupi/thumbs/vina-sommelier-club-vino-mikulov_170_340.jpg",
+    "priceNew": 99.9,
+    "priceOld": 139.86,
+    "validUntil": "2027-01-03",
+    "url": "https://www.kupi.cz/sleva/vina-sommelier-club-vino-mikulov-privlastkova"
+  },
+  {
+    "id": "aeb73b3",
+    "name": "Vína Vinselekt Michlovský - přívlastková",
+    "desc": "0.75 l",
+    "store": "albert",
+    "storeName": "Albert",
+    "category": "Víno ostatní",
+    "emoji": "🍷",
+    "image": "https://img.kupi.cz/kupi/thumbs/vina-vinselekt-michlovsky-privlastkova_170_340.jpg",
+    "priceNew": 119.9,
+    "priceOld": 167.86,
+    "validUntil": "2026-12-20",
+    "url": "https://www.kupi.cz/sleva/vina-vinselekt-michlovsky-privlastkova"
   },
   {
     "id": "a65b638",
@@ -3262,20 +3976,6 @@
     "url": "https://www.kupi.cz/sleva/file-z-aljasky-mrazene-nowaco"
   },
   {
-    "id": "k496f9f",
-    "name": "Filtry do konvice Maxtra Pro Pure Performance Brita",
-    "desc": "6 ks",
-    "store": "kaufland",
-    "storeName": "Kaufland",
-    "category": "Kuchyňské potřeby",
-    "emoji": "🛒",
-    "image": "https://img.kupi.cz/kupi/thumbs/filtry-do-konvice-maxtra-pro-pure-performance-brita_170_340.jpg",
-    "priceNew": 599.9,
-    "priceOld": 839.86,
-    "validUntil": "2026-12-20",
-    "url": "https://www.kupi.cz/sleva/filtry-do-konvice-maxtra-pro-pure-performance-brita"
-  },
-  {
     "id": "k51da31",
     "name": "Hovězí plec rolovaná K-Favourites",
     "desc": "1 kg",
@@ -3458,6 +4158,20 @@
     "url": "https://www.kupi.cz/sleva/koberec"
   },
   {
+    "id": "k972772",
+    "name": "Kovový regál",
+    "desc": "1 ks",
+    "store": "kaufland",
+    "storeName": "Kaufland",
+    "category": "Dílna",
+    "emoji": "🛒",
+    "image": "https://img.kupi.cz/kupi/thumbs/kovovy-regal_170_340.png",
+    "priceNew": 449.9,
+    "priceOld": 629.86,
+    "validUntil": "2026-12-20",
+    "url": "https://www.kupi.cz/sleva/kovovy-regal"
+  },
+  {
     "id": "k048260",
     "name": "Krůtí prsa",
     "desc": "1 kg",
@@ -3596,20 +4310,6 @@
     "priceOld": 102.06,
     "validUntil": "2026-12-20",
     "url": "https://www.kupi.cz/sleva/margarin-flora"
-  },
-  {
-    "id": "kee725e",
-    "name": "Máslo Jihočeské Madeta",
-    "desc": "10 g",
-    "store": "kaufland",
-    "storeName": "Kaufland",
-    "category": "Másla",
-    "emoji": "🧈",
-    "image": "https://img.kupi.cz/kupi/thumbs/maslo-jihoceske-madeta_170_340.jpg",
-    "priceNew": 34.9,
-    "priceOld": 48.86,
-    "validUntil": "2026-12-17",
-    "url": "https://www.kupi.cz/sleva/maslo-jihoceske-madeta"
   },
   {
     "id": "ked441b",
@@ -3894,7 +4594,7 @@
   {
     "id": "kb25ea0",
     "name": "Prací gel Ariel",
-    "desc": "4 l",
+    "desc": "1 ks",
     "store": "kaufland",
     "storeName": "Kaufland",
     "category": "Prací prostředky",
@@ -3922,7 +4622,7 @@
   {
     "id": "k96b4f9",
     "name": "Prací prášek Ariel",
-    "desc": "2,75 kg",
+    "desc": "1 ks",
     "store": "kaufland",
     "storeName": "Kaufland",
     "category": "Prací prostředky",
@@ -3946,6 +4646,20 @@
     "priceOld": 531.86,
     "validUntil": "2026-12-20",
     "url": "https://www.kupi.cz/sleva/praci-prasek-persil"
+  },
+  {
+    "id": "k7e89cd",
+    "name": "Přehoz - pléd",
+    "desc": "1 ks",
+    "store": "kaufland",
+    "storeName": "Kaufland",
+    "category": "Bytový textil",
+    "emoji": "🛒",
+    "image": "https://img.kupi.cz/kupi/thumbs/prehoz-pled_170_340.jpg",
+    "priceNew": 269.9,
+    "priceOld": 377.86,
+    "validUntil": "2026-12-20",
+    "url": "https://www.kupi.cz/sleva/prehoz-pled"
   },
   {
     "id": "k0c3437",
@@ -3976,6 +4690,20 @@
     "url": "https://www.kupi.cz/sleva/prosteradlo"
   },
   {
+    "id": "k1ff848",
+    "name": "Pyžamo Esmara",
+    "desc": "1 ks",
+    "store": "kaufland",
+    "storeName": "Kaufland",
+    "category": "Dámské oblečení",
+    "emoji": "🛒",
+    "image": "https://img.kupi.cz/kupi/thumbs/pyzamo-esmara_170_340.png",
+    "priceNew": 149.9,
+    "priceOld": 209.86,
+    "validUntil": "2026-12-20",
+    "url": "https://www.kupi.cz/sleva/pyzamo-esmara"
+  },
+  {
     "id": "k97efc1",
     "name": "Rajčata cherry Roma",
     "desc": "0.25 kg",
@@ -3990,6 +4718,20 @@
     "url": "https://www.kupi.cz/sleva/rajcata-cherry-roma"
   },
   {
+    "id": "k094416",
+    "name": "Rohožka",
+    "desc": "1 ks",
+    "store": "kaufland",
+    "storeName": "Kaufland",
+    "category": "Ostatní potřeby pro domácnost",
+    "emoji": "🛒",
+    "image": "https://img.kupi.cz/kupi/thumbs/rohozka-1_170_340.jpg",
+    "priceNew": 39.9,
+    "priceOld": 55.86,
+    "validUntil": "2026-12-20",
+    "url": "https://www.kupi.cz/sleva/rohozka"
+  },
+  {
     "id": "kcdde92",
     "name": "Rybí prsty předsmažené mražené Nowaco",
     "desc": "250 g",
@@ -4002,6 +4744,20 @@
     "priceOld": 46.06,
     "validUntil": "2026-12-20",
     "url": "https://www.kupi.cz/sleva/rybi-prsty-predsmazene-mrazene-nowaco"
+  },
+  {
+    "id": "k2e032d",
+    "name": "Salám K-Classic",
+    "desc": "100 g",
+    "store": "kaufland",
+    "storeName": "Kaufland",
+    "category": "Šunky a salámy",
+    "emoji": "🥩",
+    "image": "https://img.kupi.cz/kupi/thumbs/salam-k-classic_170_340.jpg",
+    "priceNew": 39.9,
+    "priceOld": 55.86,
+    "validUntil": "2026-12-20",
+    "url": "https://www.kupi.cz/sleva/salam-k-classic"
   },
   {
     "id": "kad9c86",
@@ -4186,20 +4942,6 @@
     "url": "https://www.kupi.cz/sleva/tunak-exclusive-franz-josef-kaiser"
   },
   {
-    "id": "kd80be6",
-    "name": "Tyčinka Ledové kaštany Orion",
-    "desc": "45 g",
-    "store": "kaufland",
-    "storeName": "Kaufland",
-    "category": "Čokoládové tyčinky",
-    "emoji": "🍫",
-    "image": "https://img.kupi.cz/kupi/thumbs/ledove-kastany-orion-2_170_340.jpg",
-    "priceNew": 12.9,
-    "priceOld": 18.06,
-    "validUntil": "2026-12-20",
-    "url": "https://www.kupi.cz/sleva/tycinka-ledove-kastany-orion"
-  },
-  {
     "id": "k5cab8e",
     "name": "Ústní voda Listerine",
     "desc": "500 ml",
@@ -4284,20 +5026,6 @@
     "url": "https://www.kupi.cz/sleva/vonne-perlicky-do-pracky-lenor"
   },
   {
-    "id": "keb33d2",
-    "name": "Vonné tyčinky Glade by Brise",
-    "desc": "50 ml",
-    "store": "kaufland",
-    "storeName": "Kaufland",
-    "category": "Vůně do bytu",
-    "emoji": "🛒",
-    "image": "https://img.kupi.cz/kupi/thumbs/vonne-tycinky-glade-by-brise_170_340.jpg",
-    "priceNew": 79.9,
-    "priceOld": 111.86,
-    "validUntil": "2026-12-20",
-    "url": "https://www.kupi.cz/sleva/vonne-tycinky-glade-by-brise"
-  },
-  {
     "id": "k5bf92e",
     "name": "Whiskey irská Tullamore Dew",
     "desc": "0.5 l",
@@ -4354,6 +5082,20 @@
     "url": "https://www.kupi.cz/sleva/zrnkove-kavy-eduscho"
   },
   {
+    "id": "tdad1a4",
+    "name": "3D puzzle Ravensburger",
+    "desc": "1 ks",
+    "store": "tesco",
+    "storeName": "Tesco",
+    "category": "Stavebnice a puzzle",
+    "emoji": "🛒",
+    "image": "https://img.kupi.cz/kupi/thumbs/3d-puzzle-ravensburger_170_340.png",
+    "priceNew": 199.0,
+    "priceOld": 278.6,
+    "validUntil": "2027-01-03",
+    "url": "https://www.kupi.cz/sleva/3d-puzzle-ravensburger"
+  },
+  {
     "id": "tec46a9",
     "name": "Adventní kalendář Lindt",
     "desc": "170 g",
@@ -4382,18 +5124,32 @@
     "url": "https://www.kupi.cz/sleva/alobal-fino"
   },
   {
-    "id": "t98bebb",
-    "name": "Ananas",
+    "id": "tbfb064",
+    "name": "Anglický rohlík",
+    "desc": "100 g",
+    "store": "tesco",
+    "storeName": "Tesco",
+    "category": "Slané pečivo",
+    "emoji": "🍞",
+    "image": "https://img.kupi.cz/kupi/thumbs/anglicky-rohlik_170_340.png",
+    "priceNew": 19.9,
+    "priceOld": 27.86,
+    "validUntil": "2026-12-24",
+    "url": "https://www.kupi.cz/sleva/anglicky-rohlik"
+  },
+  {
+    "id": "t51ff4e",
+    "name": "Automatický osvěžovač vzduchu Glade",
     "desc": "1 ks",
     "store": "tesco",
     "storeName": "Tesco",
-    "category": "Banány a exotické ovoce",
-    "emoji": "🍎",
-    "image": "https://img.kupi.cz/kupi/thumbs/ananas-2_170_340.jpg",
-    "priceNew": 39.9,
-    "priceOld": 55.86,
-    "validUntil": "2026-12-24",
-    "url": "https://www.kupi.cz/sleva/ananas"
+    "category": "Vůně do bytu",
+    "emoji": "🛒",
+    "image": "https://img.kupi.cz/kupi/thumbs/automaticky-osvezovac-vzduchu-glade_170_340.png",
+    "priceNew": 69.9,
+    "priceOld": 97.86,
+    "validUntil": "2027-02-22",
+    "url": "https://www.kupi.cz/sleva/automaticky-osvezovac-vzduchu-glade"
   },
   {
     "id": "tb609af",
@@ -4448,7 +5204,7 @@
     "image": "https://img.kupi.cz/kupi/thumbs/avokado_170_340.jpg",
     "priceNew": 19.9,
     "priceOld": 27.86,
-    "validUntil": "2026-12-20",
+    "validUntil": "2026-12-31",
     "url": "https://www.kupi.cz/sleva/avokado"
   },
   {
@@ -4474,9 +5230,9 @@
     "category": "Slané pečivo",
     "emoji": "🍞",
     "image": "https://img.kupi.cz/kupi/thumbs/bageta-francouzska_170_340.png",
-    "priceNew": 14.9,
-    "priceOld": 20.86,
-    "validUntil": "2027-01-05",
+    "priceNew": 5.9,
+    "priceOld": 8.26,
+    "validUntil": "2026-12-23",
     "url": "https://www.kupi.cz/sleva/bageta-francouzska"
   },
   {
@@ -4488,9 +5244,9 @@
     "category": "Banány a exotické ovoce",
     "emoji": "🍎",
     "image": "https://img.kupi.cz/kupi/thumbs/banany_170_340.jpg",
-    "priceNew": 17.9,
-    "priceOld": 25.06,
-    "validUntil": "2026-12-20",
+    "priceNew": 14.9,
+    "priceOld": 20.86,
+    "validUntil": "2026-12-24",
     "url": "https://www.kupi.cz/sleva/banany"
   },
   {
@@ -4530,9 +5286,9 @@
     "category": "Jogurty",
     "emoji": "🥛",
     "image": "https://img.kupi.cz/kupi/thumbs/bily-jogurt-selsky-hollandia_170_340.png",
-    "priceNew": 18.9,
-    "priceOld": 26.46,
-    "validUntil": "2026-12-29",
+    "priceNew": 16.9,
+    "priceOld": 23.66,
+    "validUntil": "2026-12-24",
     "url": "https://www.kupi.cz/sleva/bily-jogurt-selsky-hollandia"
   },
   {
@@ -4628,9 +5384,9 @@
     "category": "Brambory",
     "emoji": "🥔",
     "image": "https://img.kupi.cz/kupi/thumbs/brambory-konzumni-pozdni_170_340.jpg",
-    "priceNew": 34.9,
-    "priceOld": 48.86,
-    "validUntil": "2026-12-28",
+    "priceNew": 9.9,
+    "priceOld": 13.86,
+    "validUntil": "2026-12-23",
     "url": "https://www.kupi.cz/sleva/brambory-konzumni-pozdni"
   },
   {
@@ -4732,20 +5488,6 @@
     "url": "https://www.kupi.cz/sleva/chipsy-lays"
   },
   {
-    "id": "t2c332a",
-    "name": "Chipsy Pringles - tubus",
-    "desc": "125 g",
-    "store": "tesco",
-    "storeName": "Tesco",
-    "category": "Chipsy, křupky, tyčinky",
-    "emoji": "🛒",
-    "image": "https://img.kupi.cz/kupi/thumbs/chipsy-pringles-tubus-1_170_340.jpg",
-    "priceNew": 43.1,
-    "priceOld": 60.34,
-    "validUntil": "2026-12-31",
-    "url": "https://www.kupi.cz/sleva/chipsy-pringles-tubus"
-  },
-  {
     "id": "t2fb38c",
     "name": "Chléb bez lepku Pan Blanco Schär",
     "desc": "250 g",
@@ -4776,15 +5518,15 @@
   {
     "id": "t4d06dd",
     "name": "Cibule kuchyňská žlutá",
-    "desc": "1 kg",
+    "desc": "1 ks",
     "store": "tesco",
     "storeName": "Tesco",
     "category": "Cibule a česnek",
     "emoji": "🛒",
     "image": "https://img.kupi.cz/kupi/thumbs/cibule-kuchynska-zluta_170_340.jpg",
-    "priceNew": 12.9,
-    "priceOld": 18.06,
-    "validUntil": "2026-12-24",
+    "priceNew": 1.61,
+    "priceOld": 2.25,
+    "validUntil": "",
     "url": "https://www.kupi.cz/sleva/cibule-kuchynska-zluta"
   },
   {
@@ -4810,8 +5552,8 @@
     "category": "Citrusové plody",
     "emoji": "🍋",
     "image": "https://img.kupi.cz/kupi/thumbs/citrony_170_340.jpg",
-    "priceNew": 3.29,
-    "priceOld": 4.61,
+    "priceNew": 4.61,
+    "priceOld": 6.45,
     "validUntil": "2026-12-22",
     "url": "https://www.kupi.cz/sleva/citrony"
   },
@@ -4898,6 +5640,48 @@
     "priceOld": 44.66,
     "validUntil": "2026-12-22",
     "url": "https://www.kupi.cz/sleva/cokoladky-kinder"
+  },
+  {
+    "id": "tc3055b",
+    "name": "Čokoládové vajíčko s překvapením Kinder Surprise",
+    "desc": "20 g",
+    "store": "tesco",
+    "storeName": "Tesco",
+    "category": "Ostatní sladkosti",
+    "emoji": "🍫",
+    "image": "https://img.kupi.cz/kupi/thumbs/cokoladove-vajicko-s-prekvapenim-kinder-surprise_170_340.jpg",
+    "priceNew": 24.9,
+    "priceOld": 34.86,
+    "validUntil": "2026-12-23",
+    "url": "https://www.kupi.cz/sleva/cokoladove-vajicko-s-prekvapenim-kinder-surprise"
+  },
+  {
+    "id": "t10273b",
+    "name": "Čokoládový anděl",
+    "desc": "60 g",
+    "store": "tesco",
+    "storeName": "Tesco",
+    "category": "Ostatní sladkosti",
+    "emoji": "🍫",
+    "image": "https://img.kupi.cz/kupi/thumbs/cokoladovy-andel-1_170_340.jpg",
+    "priceNew": 39.9,
+    "priceOld": 55.86,
+    "validUntil": "2026-12-20",
+    "url": "https://www.kupi.cz/sleva/cokoladovy-andel"
+  },
+  {
+    "id": "t3b07f1",
+    "name": "Čokoládový Mikuláš Kit Kat Nestlé",
+    "desc": "45 g",
+    "store": "tesco",
+    "storeName": "Tesco",
+    "category": "Ostatní sladkosti",
+    "emoji": "🍫",
+    "image": "https://img.kupi.cz/kupi/thumbs/mikulas-kit-kat-nestle_170_340.jpg",
+    "priceNew": 29.9,
+    "priceOld": 41.86,
+    "validUntil": "2026-12-20",
+    "url": "https://www.kupi.cz/sleva/cokoladovy-mikulas-kit-kat-nestle"
   },
   {
     "id": "t309d3c",
@@ -5138,20 +5922,6 @@
     "url": "https://www.kupi.cz/sleva/hotova-jidla-good-lunch-bonduelle"
   },
   {
-    "id": "t55b5d2",
-    "name": "Houska - raženka",
-    "desc": "65 g",
-    "store": "tesco",
-    "storeName": "Tesco",
-    "category": "Slané pečivo",
-    "emoji": "🍞",
-    "image": "https://img.kupi.cz/kupi/thumbs/houska-razenka_170_340.jpg",
-    "priceNew": 4.9,
-    "priceOld": 6.86,
-    "validUntil": "2026-12-28",
-    "url": "https://www.kupi.cz/sleva/houska-razenka"
-  },
-  {
     "id": "t4c796a",
     "name": "Hovězí plec rolovaná K-Favourites",
     "desc": "1 kg",
@@ -5280,7 +6050,7 @@
   {
     "id": "t59b146",
     "name": "Instantní káva Jacobs Velvet Gold Crema",
-    "desc": "200 g",
+    "desc": "180 g",
     "store": "tesco",
     "storeName": "Tesco",
     "category": "Káva",
@@ -5300,9 +6070,9 @@
     "category": "Káva",
     "emoji": "☕",
     "image": "https://img.kupi.cz/kupi/thumbs/instantni-kava-nescafe-classic-1_170_340.png",
-    "priceNew": 79.9,
-    "priceOld": 111.86,
-    "validUntil": "2026-12-31",
+    "priceNew": 129.9,
+    "priceOld": 181.86,
+    "validUntil": "2026-12-24",
     "url": "https://www.kupi.cz/sleva/instantni-kava-nescafe-classic"
   },
   {
@@ -5330,7 +6100,7 @@
     "image": "https://img.kupi.cz/kupi/thumbs/instantni-kava-nescafe-gold-original_170_340.png",
     "priceNew": 189.9,
     "priceOld": 265.86,
-    "validUntil": "2026-12-31",
+    "validUntil": "2026-12-23",
     "url": "https://www.kupi.cz/sleva/instantni-kava-nescafe-gold-original"
   },
   {
@@ -5454,10 +6224,24 @@
     "category": "Mražené maso, drůbež a ryby",
     "emoji": "🥩",
     "image": "https://img.kupi.cz/kupi/thumbs/kachna-mrazena-2_170_340.jpg",
-    "priceNew": 79.9,
-    "priceOld": 111.86,
-    "validUntil": "2026-12-20",
+    "priceNew": 59.9,
+    "priceOld": 83.86,
+    "validUntil": "2026-12-23",
     "url": "https://www.kupi.cz/sleva/kachna-mrazena"
+  },
+  {
+    "id": "tb3c330",
+    "name": "Kachna Vodňanská kachna",
+    "desc": "1 kg",
+    "store": "tesco",
+    "storeName": "Tesco",
+    "category": "Drůbež",
+    "emoji": "🍗",
+    "image": "https://img.kupi.cz/kupi/thumbs/kachna-vodnanska-kachna_170_340.png",
+    "priceNew": 99.9,
+    "priceOld": 139.86,
+    "validUntil": "2026-12-24",
+    "url": "https://www.kupi.cz/sleva/kachna-vodnanska-kachna"
   },
   {
     "id": "t378e95",
@@ -5514,20 +6298,6 @@
     "priceOld": 4.9,
     "validUntil": "2026-12-20",
     "url": "https://www.kupi.cz/sleva/kaiserka-special"
-  },
-  {
-    "id": "t32d833",
-    "name": "Kapsičky pro kočky Fantastic Felix Purina",
-    "desc": "85 g",
-    "store": "tesco",
-    "storeName": "Tesco",
-    "category": "Výrobky a krmivo pro kočky",
-    "emoji": "🛒",
-    "image": "https://img.kupi.cz/kupi/thumbs/kapsicky-pro-kocky-fantastic-felix-purina-1_170_340.jpg",
-    "priceNew": 269.9,
-    "priceOld": 377.86,
-    "validUntil": "2026-12-20",
-    "url": "https://www.kupi.cz/sleva/kapsicky-pro-kocky-fantastic-felix-purina"
   },
   {
     "id": "tf944eb",
@@ -5614,20 +6384,6 @@
     "url": "https://www.kupi.cz/sleva/kartacek-na-zuby-curaprox"
   },
   {
-    "id": "t3bed0b",
-    "name": "Kečup Gurmán Otma",
-    "desc": "520 g",
-    "store": "tesco",
-    "storeName": "Tesco",
-    "category": "Kečupy a protlaky",
-    "emoji": "🛒",
-    "image": "https://img.kupi.cz/kupi/thumbs/kecup-gurman-otma_170_340.png",
-    "priceNew": 44.9,
-    "priceOld": 62.86,
-    "validUntil": "2026-12-22",
-    "url": "https://www.kupi.cz/sleva/kecup-gurman-otma"
-  },
-  {
     "id": "t2a0bc1",
     "name": "Kečup Heinz",
     "desc": "425 g",
@@ -5698,6 +6454,20 @@
     "url": "https://www.kupi.cz/sleva/klobasa-makoi-pick"
   },
   {
+    "id": "ta9dcec",
+    "name": "Knedlík bramborový",
+    "desc": "500 g",
+    "store": "tesco",
+    "storeName": "Tesco",
+    "category": "Hotová jídla a přílohy",
+    "emoji": "🥔",
+    "image": "https://img.kupi.cz/kupi/thumbs/knedlik-bramborovy_170_340.jpg",
+    "priceNew": 32.9,
+    "priceOld": 46.06,
+    "validUntil": "2026-12-23",
+    "url": "https://www.kupi.cz/sleva/knedlik-bramborovy"
+  },
+  {
     "id": "tf8e6b6",
     "name": "Knedlík houskový",
     "desc": "600 g",
@@ -5736,22 +6506,8 @@
     "image": "https://img.kupi.cz/kupi/thumbs/kofola_170_340.png",
     "priceNew": 19.9,
     "priceOld": 27.86,
-    "validUntil": "2026-12-20",
+    "validUntil": "2026-12-23",
     "url": "https://www.kupi.cz/sleva/kofola"
-  },
-  {
-    "id": "t07beff",
-    "name": "Kompot ananas Giana",
-    "desc": "565 g",
-    "store": "tesco",
-    "storeName": "Tesco",
-    "category": "Konzervované ovoce",
-    "emoji": "🍎",
-    "image": "https://img.kupi.cz/kupi/thumbs/kompot-ananas-giana_170_340.jpg",
-    "priceNew": 29.9,
-    "priceOld": 41.86,
-    "validUntil": "2027-01-02",
-    "url": "https://www.kupi.cz/sleva/kompot-ananas-giana"
   },
   {
     "id": "t7be9a6",
@@ -5784,15 +6540,15 @@
   {
     "id": "t689da9",
     "name": "Kornbageta",
-    "desc": "115 g",
+    "desc": "110 g",
     "store": "tesco",
     "storeName": "Tesco",
     "category": "Slané pečivo",
     "emoji": "🍞",
     "image": "https://img.kupi.cz/kupi/thumbs/kornbageta_170_340.jpg",
-    "priceNew": 7.9,
-    "priceOld": 11.06,
-    "validUntil": "2026-12-20",
+    "priceNew": 6.9,
+    "priceOld": 9.66,
+    "validUntil": "2026-12-24",
     "url": "https://www.kupi.cz/sleva/kornbageta"
   },
   {
@@ -5978,20 +6734,6 @@
     "url": "https://www.kupi.cz/sleva/kureci-prsni-rizky-vodnanske-kure"
   },
   {
-    "id": "tb4b032",
-    "name": "Kuřecí stehenní řízky Vodňanské kuře",
-    "desc": "0.5 kg",
-    "store": "tesco",
-    "storeName": "Tesco",
-    "category": "Drůbež",
-    "emoji": "🍗",
-    "image": "https://img.kupi.cz/kupi/thumbs/rizky-kureci-stehenni-vodnanske-kure_170_340.png",
-    "priceNew": 49.9,
-    "priceOld": 69.86,
-    "validUntil": "2026-12-31",
-    "url": "https://www.kupi.cz/sleva/kureci-stehenni-rizky-vodnanske-kure"
-  },
-  {
     "id": "tc6af20",
     "name": "Kuřecí stehna",
     "desc": "1 kg",
@@ -6032,6 +6774,20 @@
     "priceOld": 111.86,
     "validUntil": "2026-12-24",
     "url": "https://www.kupi.cz/sleva/kureci-stehna-vocilka"
+  },
+  {
+    "id": "t649e50",
+    "name": "Květák",
+    "desc": "1 ks",
+    "store": "tesco",
+    "storeName": "Tesco",
+    "category": "Ostatní zelenina",
+    "emoji": "🥦",
+    "image": "https://img.kupi.cz/kupi/thumbs/kvetak_170_340.jpg",
+    "priceNew": 44.9,
+    "priceOld": 62.86,
+    "validUntil": "2026-12-24",
+    "url": "https://www.kupi.cz/sleva/kvetak"
   },
   {
     "id": "t40f907",
@@ -6076,20 +6832,6 @@
     "url": "https://www.kupi.cz/sleva/lego-botanicals"
   },
   {
-    "id": "tf754bb",
-    "name": "Lego Speed Champions",
-    "desc": "1 ks",
-    "store": "tesco",
-    "storeName": "Tesco",
-    "category": "Stavebnice a puzzle",
-    "emoji": "🛒",
-    "image": "https://img.kupi.cz/kupi/thumbs/lego-speed-champions_170_340.jpg",
-    "priceNew": 439.0,
-    "priceOld": 614.6,
-    "validUntil": "2027-01-03",
-    "url": "https://www.kupi.cz/sleva/lego-speed-champions"
-  },
-  {
     "id": "t5f3eef",
     "name": "Likér na pečení Božkov",
     "desc": "0.5 l",
@@ -6112,8 +6854,8 @@
     "category": "Limonády",
     "emoji": "🥤",
     "image": "https://img.kupi.cz/kupi/thumbs/limonada-coca-cola_170_340.png",
-    "priceNew": 24.9,
-    "priceOld": 34.86,
+    "priceNew": 89.9,
+    "priceOld": 125.86,
     "validUntil": "2026-12-24",
     "url": "https://www.kupi.cz/sleva/limonada-coca-cola"
   },
@@ -6142,7 +6884,7 @@
     "image": "https://img.kupi.cz/kupi/thumbs/limonada-pepsi_170_340.png",
     "priceNew": 99.6,
     "priceOld": 139.44,
-    "validUntil": "2026-12-20",
+    "validUntil": "2026-12-23",
     "url": "https://www.kupi.cz/sleva/limonada-pepsi"
   },
   {
@@ -6182,8 +6924,8 @@
     "category": "Ryby a mořské plody",
     "emoji": "🐟",
     "image": "https://img.kupi.cz/kupi/thumbs/losos-obecny-filety_170_340.png",
-    "priceNew": 97.98,
-    "priceOld": 137.17,
+    "priceNew": 102.88,
+    "priceOld": 144.03,
     "validUntil": "2026-12-22",
     "url": "https://www.kupi.cz/sleva/losos-obecny-filety"
   },
@@ -6342,6 +7084,34 @@
     "url": "https://www.kupi.cz/sleva/maslo-jihoceske-madeta"
   },
   {
+    "id": "t6f8247",
+    "name": "Máslo Karlova Koruna",
+    "desc": "250 g",
+    "store": "tesco",
+    "storeName": "Tesco",
+    "category": "Másla",
+    "emoji": "🧈",
+    "image": "https://img.kupi.cz/img/logos/fb_kupi.png",
+    "priceNew": 24.9,
+    "priceOld": 34.86,
+    "validUntil": "2026-12-23",
+    "url": "https://www.kupi.cz/sleva/maslo-karlova-koruna"
+  },
+  {
+    "id": "te9847d",
+    "name": "Máslo Lakmilk",
+    "desc": "250 g",
+    "store": "tesco",
+    "storeName": "Tesco",
+    "category": "Másla",
+    "emoji": "🧈",
+    "image": "https://img.kupi.cz/kupi/thumbs/maslo-lakmilk_170_340.png",
+    "priceNew": 34.9,
+    "priceOld": 48.86,
+    "validUntil": "",
+    "url": "https://www.kupi.cz/sleva/maslo-lakmilk"
+  },
+  {
     "id": "ta7a855",
     "name": "Máslo Opočenské Bohemilk",
     "desc": "250 g",
@@ -6354,6 +7124,20 @@
     "priceOld": 37.66,
     "validUntil": "2026-12-24",
     "url": "https://www.kupi.cz/sleva/maslo-opocenske-bohemilk"
+  },
+  {
+    "id": "t102a44",
+    "name": "Máslo selské Pilos",
+    "desc": "300 g",
+    "store": "tesco",
+    "storeName": "Tesco",
+    "category": "Másla",
+    "emoji": "🧈",
+    "image": "https://img.kupi.cz/kupi/thumbs/maslo-selske-pilos_170_340.jpg",
+    "priceNew": 34.9,
+    "priceOld": 48.86,
+    "validUntil": "2026-12-24",
+    "url": "https://www.kupi.cz/sleva/maslo-selske-pilos"
   },
   {
     "id": "t9f3433",
@@ -6622,20 +7406,6 @@
     "url": "https://www.kupi.cz/sleva/mleta-kava-tchibo-exclusive"
   },
   {
-    "id": "t642c04",
-    "name": "Mleté maso mix",
-    "desc": "1 kg",
-    "store": "tesco",
-    "storeName": "Tesco",
-    "category": "Ostatní maso",
-    "emoji": "🥩",
-    "image": "https://img.kupi.cz/kupi/thumbs/mlete-maso-mix_170_340.jpg",
-    "priceNew": 139.0,
-    "priceOld": 194.6,
-    "validUntil": "2026-12-23",
-    "url": "https://www.kupi.cz/sleva/mlete-maso-mix"
-  },
-  {
     "id": "t794698",
     "name": "Mop set Ultramax Vileda",
     "desc": "1 ks",
@@ -6870,7 +7640,7 @@
     "image": "https://img.kupi.cz/kupi/thumbs/okurky-machland_170_340.jpg",
     "priceNew": 29.9,
     "priceOld": 41.86,
-    "validUntil": "2026-12-20",
+    "validUntil": "2026-12-23",
     "url": "https://www.kupi.cz/sleva/okurky-machland"
   },
   {
@@ -6980,10 +7750,24 @@
     "category": "Oplatky, perníky a trubičky",
     "emoji": "🛒",
     "image": "https://img.kupi.cz/kupi/thumbs/oplatky-horalky-sedita-1_170_340.jpg",
-    "priceNew": 16.9,
-    "priceOld": 23.66,
-    "validUntil": "2026-12-29",
+    "priceNew": 49.9,
+    "priceOld": 69.86,
+    "validUntil": "2026-12-24",
     "url": "https://www.kupi.cz/sleva/oplatky-horalky-sedita"
+  },
+  {
+    "id": "t9db97a",
+    "name": "Oplatky Mila Sedita",
+    "desc": "50 g",
+    "store": "tesco",
+    "storeName": "Tesco",
+    "category": "Oplatky, perníky a trubičky",
+    "emoji": "🛒",
+    "image": "https://img.kupi.cz/kupi/thumbs/oplatky-mila-sedita_170_340.jpg",
+    "priceNew": 12.9,
+    "priceOld": 18.06,
+    "validUntil": "2026-12-23",
+    "url": "https://www.kupi.cz/sleva/oplatky-mila-sedita"
   },
   {
     "id": "t786f65",
@@ -6998,20 +7782,6 @@
     "priceOld": 82.46,
     "validUntil": "2026-12-22",
     "url": "https://www.kupi.cz/sleva/osvezovac-vzduchu-air-wick-napln"
-  },
-  {
-    "id": "t65542d",
-    "name": "Osvěžovač vzduchu Bathroom Ambi Pur",
-    "desc": "7 ml",
-    "store": "tesco",
-    "storeName": "Tesco",
-    "category": "Vůně do bytu",
-    "emoji": "🛒",
-    "image": "https://img.kupi.cz/kupi/thumbs/osvezovac-vzduchu-bathroom-ambi-pur_170_340.jpg",
-    "priceNew": 79.9,
-    "priceOld": 111.86,
-    "validUntil": "2026-12-28",
-    "url": "https://www.kupi.cz/sleva/osvezovac-vzduchu-bathroom-ambi-pur"
   },
   {
     "id": "t18cdb5",
@@ -7052,8 +7822,22 @@
     "image": "https://img.kupi.cz/kupi/thumbs/osvezovac-vzduchu-ve-spreji-ambi-pur_170_340.jpg",
     "priceNew": 79.9,
     "priceOld": 111.86,
-    "validUntil": "2026-12-28",
+    "validUntil": "2026-12-23",
     "url": "https://www.kupi.cz/sleva/osvezovac-vzduchu-ve-spreji-ambi-pur"
+  },
+  {
+    "id": "t927d2b",
+    "name": "Osvěžovač vzduchu ve spreji Glade by Brise",
+    "desc": "300 ml",
+    "store": "tesco",
+    "storeName": "Tesco",
+    "category": "Vůně do bytu",
+    "emoji": "🛒",
+    "image": "https://img.kupi.cz/kupi/thumbs/osvezovac-vzduchu-ve-spreji-glade-by-brise-1_170_340.jpg",
+    "priceNew": 49.9,
+    "priceOld": 69.86,
+    "validUntil": "2026-12-24",
+    "url": "https://www.kupi.cz/sleva/osvezovac-vzduchu-ve-spreji-glade-by-brise"
   },
   {
     "id": "t5efda4",
@@ -7134,9 +7918,9 @@
     "category": "Paštiky",
     "emoji": "🛒",
     "image": "https://img.kupi.cz/kupi/thumbs/pastika-majka-hame_170_340.jpg",
-    "priceNew": 16.9,
-    "priceOld": 23.66,
-    "validUntil": "2026-12-31",
+    "priceNew": 19.9,
+    "priceOld": 27.86,
+    "validUntil": "2026-12-23",
     "url": "https://www.kupi.cz/sleva/pastika-majka-hame"
   },
   {
@@ -7234,7 +8018,7 @@
     "image": "https://img.kupi.cz/kupi/thumbs/pivo-svetle-vycepni-10-branik-1_170_340.jpg",
     "priceNew": 9.9,
     "priceOld": 13.86,
-    "validUntil": "2026-12-20",
+    "validUntil": "2026-12-23",
     "url": "https://www.kupi.cz/sleva/pivo-svetle-vycepni-10-branik"
   },
   {
@@ -7246,9 +8030,9 @@
     "category": "Pivo",
     "emoji": "🍺",
     "image": "https://img.kupi.cz/kupi/thumbs/pivo-svetle-vycepni-10-staropramen_170_340.jpg",
-    "priceNew": 11.5,
-    "priceOld": 16.1,
-    "validUntil": "2026-12-31",
+    "priceNew": 10.9,
+    "priceOld": 15.26,
+    "validUntil": "2026-12-23",
     "url": "https://www.kupi.cz/sleva/pivo-svetle-vycepni-10-staropramen"
   },
   {
@@ -7290,7 +8074,7 @@
     "image": "https://img.kupi.cz/kupi/thumbs/pivo-svetle-vycepni-razna-10-radegast-1_170_340.jpg",
     "priceNew": 13.9,
     "priceOld": 19.46,
-    "validUntil": "2026-12-24",
+    "validUntil": "2026-12-23",
     "url": "https://www.kupi.cz/sleva/pivo-svetle-vycepni-razna-10-radegast"
   },
   {
@@ -7388,7 +8172,7 @@
     "image": "https://img.kupi.cz/kupi/thumbs/pivo-svetly-lezak-11-zlatopramen_170_340.png",
     "priceNew": 33.9,
     "priceOld": 47.46,
-    "validUntil": "2026-12-31",
+    "validUntil": "2026-12-24",
     "url": "https://www.kupi.cz/sleva/pivo-svetly-lezak-11-zlatopramen"
   },
   {
@@ -7582,9 +8366,9 @@
     "category": "Citrusové plody",
     "emoji": "🍊",
     "image": "https://img.kupi.cz/kupi/thumbs/pomerance_170_340.jpg",
-    "priceNew": 21.9,
-    "priceOld": 30.66,
-    "validUntil": "2026-12-24",
+    "priceNew": 19.9,
+    "priceOld": 27.86,
+    "validUntil": "2026-12-23",
     "url": "https://www.kupi.cz/sleva/pomerance"
   },
   {
@@ -7618,7 +8402,7 @@
   {
     "id": "t4dedbc",
     "name": "Prací gel Ariel",
-    "desc": "4 l",
+    "desc": "1 ks",
     "store": "tesco",
     "storeName": "Tesco",
     "category": "Prací prostředky",
@@ -7688,7 +8472,7 @@
   {
     "id": "tf31df0",
     "name": "Prací prášek Ariel",
-    "desc": "2,75 kg",
+    "desc": "1 ks",
     "store": "tesco",
     "storeName": "Tesco",
     "category": "Prací prostředky",
@@ -7728,6 +8512,20 @@
     "url": "https://www.kupi.cz/sleva/prazene-pistacie-alesto"
   },
   {
+    "id": "t5a3205",
+    "name": "Přepuštěné máslo Ghí Allnature",
+    "desc": "450 ml",
+    "store": "tesco",
+    "storeName": "Tesco",
+    "category": "Másla",
+    "emoji": "🧈",
+    "image": "https://img.kupi.cz/kupi/thumbs/prepustene-maslo-ghi-allnature-1_170_340.jpg",
+    "priceNew": 99.9,
+    "priceOld": 139.86,
+    "validUntil": "2026-12-23",
+    "url": "https://www.kupi.cz/sleva/prepustene-maslo-ghi-allnature"
+  },
+  {
     "id": "t4a7eed",
     "name": "Přepuštěné máslo Ghí Living Spoon",
     "desc": "420 ml",
@@ -7736,9 +8534,9 @@
     "category": "Másla",
     "emoji": "🧈",
     "image": "https://img.kupi.cz/kupi/thumbs/prepustene-maslo-ghi-living-spoon-1_170_340.jpg",
-    "priceNew": 189.9,
-    "priceOld": 265.86,
-    "validUntil": "2026-12-31",
+    "priceNew": 149.9,
+    "priceOld": 209.86,
+    "validUntil": "2026-12-24",
     "url": "https://www.kupi.cz/sleva/prepustene-maslo-ghi-living-spoon"
   },
   {
@@ -7782,6 +8580,20 @@
     "priceOld": 237.86,
     "validUntil": "2026-12-31",
     "url": "https://www.kupi.cz/sleva/prosecco-doc-treviso-brut-mionetto"
+  },
+  {
+    "id": "t238dab",
+    "name": "Prosecco Stefano Colucci",
+    "desc": "0.75 l",
+    "store": "tesco",
+    "storeName": "Tesco",
+    "category": "Sekt",
+    "emoji": "🛒",
+    "image": "https://img.kupi.cz/kupi/thumbs/prosecco-stefano-colucci_170_340.jpg",
+    "priceNew": 49.9,
+    "priceOld": 69.86,
+    "validUntil": "2026-12-23",
+    "url": "https://www.kupi.cz/sleva/prosecco-stefano-colucci"
   },
   {
     "id": "t7110fc",
@@ -7862,9 +8674,9 @@
     "category": "Rajčata a papriky",
     "emoji": "🍅",
     "image": "https://img.kupi.cz/kupi/thumbs/rajcata-cherry-1_170_340.jpg",
-    "priceNew": 39.9,
-    "priceOld": 55.86,
-    "validUntil": "2026-12-28",
+    "priceNew": 34.9,
+    "priceOld": 48.86,
+    "validUntil": "2026-12-24",
     "url": "https://www.kupi.cz/sleva/rajcata-cherry"
   },
   {
@@ -7898,7 +8710,7 @@
   {
     "id": "t53e95c",
     "name": "Rybí filé mražené Nowaco",
-    "desc": "400 g",
+    "desc": "300 g",
     "store": "tesco",
     "storeName": "Tesco",
     "category": "Mražené maso, drůbež a ryby",
@@ -8016,9 +8828,9 @@
     "category": "Saláty",
     "emoji": "🛒",
     "image": "https://img.kupi.cz/kupi/thumbs/salat-vlassky_170_340.jpg",
-    "priceNew": 12.9,
-    "priceOld": 18.06,
-    "validUntil": "2026-12-24",
+    "priceNew": 14.9,
+    "priceOld": 20.86,
+    "validUntil": "2026-12-23",
     "url": "https://www.kupi.cz/sleva/salat-vlassky"
   },
   {
@@ -8064,20 +8876,6 @@
     "url": "https://www.kupi.cz/sleva/sekty-kralovsky-sekt"
   },
   {
-    "id": "t0db664",
-    "name": "Set na přípravu sushi F. W. Tandoori",
-    "desc": "1 ks",
-    "store": "tesco",
-    "storeName": "Tesco",
-    "category": "Polotovary",
-    "emoji": "🛒",
-    "image": "https://img.kupi.cz/kupi/thumbs/set-na-pripravu-sushi-f-w-tandoori-1_170_340.jpg",
-    "priceNew": 139.9,
-    "priceOld": 195.86,
-    "validUntil": "",
-    "url": "https://www.kupi.cz/sleva/set-na-pripravu-sushi-f-w-tandoori"
-  },
-  {
     "id": "t1a8234",
     "name": "Sirup Jupí",
     "desc": "0.7 l",
@@ -8088,7 +8886,7 @@
     "image": "https://img.kupi.cz/kupi/thumbs/sirup-jupi-2_170_340.jpg",
     "priceNew": 29.9,
     "priceOld": 41.86,
-    "validUntil": "2026-12-24",
+    "validUntil": "2026-12-23",
     "url": "https://www.kupi.cz/sleva/sirup-jupi"
   },
   {
@@ -8106,18 +8904,18 @@
     "url": "https://www.kupi.cz/sleva/sirup-yo"
   },
   {
-    "id": "t1abe23",
-    "name": "Sklenice",
-    "desc": "1 ks",
+    "id": "tcd2c63",
+    "name": "Slunečnicový olej Penny",
+    "desc": "1 l",
     "store": "tesco",
     "storeName": "Tesco",
-    "category": "Kuchyňské potřeby",
-    "emoji": "🛒",
-    "image": "https://img.kupi.cz/kupi/thumbs/sklenice-1_170_340.jpg",
-    "priceNew": 36.9,
-    "priceOld": 51.66,
-    "validUntil": "2027-01-05",
-    "url": "https://www.kupi.cz/sleva/sklenice"
+    "category": "Tuky a oleje",
+    "emoji": "🫒",
+    "image": "https://img.kupi.cz/kupi/thumbs/slunecnicovy-olej-penny_170_340.png",
+    "priceNew": 34.9,
+    "priceOld": 48.86,
+    "validUntil": "2026-12-23",
+    "url": "https://www.kupi.cz/sleva/slunecnicovy-olej-penny"
   },
   {
     "id": "tccf425",
@@ -8156,8 +8954,8 @@
     "category": "Šunky a salámy",
     "emoji": "🥩",
     "image": "https://img.kupi.cz/kupi/thumbs/sunka-nejvyssi-jakosti-le-co-1_170_340.png",
-    "priceNew": 26.9,
-    "priceOld": 37.66,
+    "priceNew": 24.9,
+    "priceOld": 34.86,
     "validUntil": "2026-12-24",
     "url": "https://www.kupi.cz/sleva/sunka-nejvyssi-jakosti-le-co"
   },
@@ -8302,20 +9100,6 @@
     "url": "https://www.kupi.cz/sleva/svicky-hrbitovni-olejove"
   },
   {
-    "id": "t5d345c",
-    "name": "Sýr camembert nakládaný Varmuža",
-    "desc": "500 g",
-    "store": "tesco",
-    "storeName": "Tesco",
-    "category": "Ostatní lahůdky",
-    "emoji": "🧀",
-    "image": "https://img.kupi.cz/kupi/thumbs/syr-camembert-nakladany-varmuza_170_340.jpg",
-    "priceNew": 109.9,
-    "priceOld": 153.86,
-    "validUntil": "2026-12-31",
-    "url": "https://www.kupi.cz/sleva/syr-camembert-nakladany-varmuza"
-  },
-  {
     "id": "tb942af",
     "name": "Sýr Eidam 30%",
     "desc": "100 g",
@@ -8360,14 +9144,14 @@
   {
     "id": "t980d00",
     "name": "Sýr Hermelín Sedlčanský",
-    "desc": "100 g",
+    "desc": "80 g",
     "store": "tesco",
     "storeName": "Tesco",
     "category": "Sýry",
     "emoji": "🧀",
     "image": "https://img.kupi.cz/kupi/thumbs/syr-hermelin-sedlcansky_170_340.png",
-    "priceNew": 28.9,
-    "priceOld": 40.46,
+    "priceNew": 49.9,
+    "priceOld": 69.86,
     "validUntil": "2026-12-24",
     "url": "https://www.kupi.cz/sleva/syr-hermelin-sedlcansky"
   },
@@ -8412,6 +9196,20 @@
     "priceOld": 111.86,
     "validUntil": "2026-12-22",
     "url": "https://www.kupi.cz/sleva/tatarska-omacka-hellmanns"
+  },
+  {
+    "id": "t30de0e",
+    "name": "Těsto perníkové bez lepku Šetra",
+    "desc": "0.3 kg",
+    "store": "tesco",
+    "storeName": "Tesco",
+    "category": "Těsta",
+    "emoji": "🛒",
+    "image": "https://img.kupi.cz/img/logos/fb_kupi.png",
+    "priceNew": 29.9,
+    "priceOld": 41.86,
+    "validUntil": "2026-12-22",
+    "url": "https://www.kupi.cz/sleva/testo-pernikove-bez-lepku-setra"
   },
   {
     "id": "t7ae439",
@@ -8582,20 +9380,6 @@
     "url": "https://www.kupi.cz/sleva/tunak-v-oleji-rio-mare"
   },
   {
-    "id": "te9f852",
-    "name": "Tyčinka Ledové kaštany Orion",
-    "desc": "45 g",
-    "store": "tesco",
-    "storeName": "Tesco",
-    "category": "Čokoládové tyčinky",
-    "emoji": "🍫",
-    "image": "https://img.kupi.cz/kupi/thumbs/ledove-kastany-orion-2_170_340.jpg",
-    "priceNew": 12.5,
-    "priceOld": 17.5,
-    "validUntil": "2026-12-31",
-    "url": "https://www.kupi.cz/sleva/tycinka-ledove-kastany-orion"
-  },
-  {
     "id": "t41fd6f",
     "name": "Tyčinka Margot Orion",
     "desc": "40 g",
@@ -8622,20 +9406,6 @@
     "priceOld": 93.66,
     "validUntil": "2026-12-29",
     "url": "https://www.kupi.cz/sleva/uhersky-salam-pick"
-  },
-  {
-    "id": "t5fa783",
-    "name": "Umělý vánoční stromek",
-    "desc": "1 ks",
-    "store": "tesco",
-    "storeName": "Tesco",
-    "category": "Doplňky do domácnosti",
-    "emoji": "🛒",
-    "image": "https://img.kupi.cz/kupi/thumbs/umely-vanocni-stromek_170_340.png",
-    "priceNew": 115.0,
-    "priceOld": 161.0,
-    "validUntil": "2026-12-29",
-    "url": "https://www.kupi.cz/sleva/umely-vanocni-stromek"
   },
   {
     "id": "teb6ee0",
@@ -8666,6 +9436,20 @@
     "url": "https://www.kupi.cz/sleva/uzeny-spek-k-mistri-od-fochu-z-modletic"
   },
   {
+    "id": "t9f2893",
+    "name": "Valašská kyška Mlékárna Valašské Meziříčí",
+    "desc": "400 g",
+    "store": "tesco",
+    "storeName": "Tesco",
+    "category": "Mléčné a jogurtové nápoje",
+    "emoji": "🧀",
+    "image": "https://img.kupi.cz/kupi/thumbs/valasska-kyska-mlekarna-valasske-mezirici_170_340.jpg",
+    "priceNew": 9.9,
+    "priceOld": 13.86,
+    "validUntil": "2026-12-23",
+    "url": "https://www.kupi.cz/sleva/valasska-kyska-mlekarna-valasske-mezirici"
+  },
+  {
     "id": "tc628a8",
     "name": "Vánočka máslová",
     "desc": "350 g",
@@ -8674,9 +9458,9 @@
     "category": "Sladké pečivo",
     "emoji": "🧈",
     "image": "https://img.kupi.cz/kupi/thumbs/vanocka-maslova-1_170_340.jpg",
-    "priceNew": 39.9,
-    "priceOld": 55.86,
-    "validUntil": "2026-12-20",
+    "priceNew": 44.9,
+    "priceOld": 62.86,
+    "validUntil": "2026-12-23",
     "url": "https://www.kupi.cz/sleva/vanocka-maslova"
   },
   {
@@ -8720,6 +9504,20 @@
     "priceOld": 55.86,
     "validUntil": "2026-12-24",
     "url": "https://www.kupi.cz/sleva/vanocka-tesco"
+  },
+  {
+    "id": "te6275d",
+    "name": "Vánoční balíček Milka",
+    "desc": "115 g",
+    "store": "tesco",
+    "storeName": "Tesco",
+    "category": "Ostatní sladkosti",
+    "emoji": "🛒",
+    "image": "https://img.kupi.cz/kupi/thumbs/vanocni-balicek-milka_170_340.jpg",
+    "priceNew": 99.9,
+    "priceOld": 139.86,
+    "validUntil": "2026-12-20",
+    "url": "https://www.kupi.cz/sleva/vanocni-balicek-milka"
   },
   {
     "id": "t98e636",
@@ -8912,9 +9710,9 @@
     "category": "Whisky a bourbon",
     "emoji": "🥃",
     "image": "https://img.kupi.cz/kupi/thumbs/whiskey-irska-tullamore-dew_170_340.png",
-    "priceNew": 299.9,
-    "priceOld": 419.86,
-    "validUntil": "2026-12-20",
+    "priceNew": 199.9,
+    "priceOld": 279.86,
+    "validUntil": "2026-12-23",
     "url": "https://www.kupi.cz/sleva/whiskey-irska-tullamore-dew"
   },
   {
@@ -9024,9 +9822,9 @@
     "category": "Káva",
     "emoji": "☕",
     "image": "https://img.kupi.cz/kupi/thumbs/zrnkova-kava-intermezzo-segafredo-1_170_340.jpg",
-    "priceNew": 289.0,
-    "priceOld": 404.6,
-    "validUntil": "2026-12-20",
+    "priceNew": 549.9,
+    "priceOld": 769.86,
+    "validUntil": "2026-12-24",
     "url": "https://www.kupi.cz/sleva/zrnkova-kava-intermezzo-segafredo"
   },
   {
